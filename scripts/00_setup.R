@@ -57,6 +57,7 @@ clean_species_values <- function(x) {
     # species
     "Caiphora_chuquitensis" = "Caiophora_chuquitensis",
     "Cavendeshia_pubescens" = "Cavendishia_pubescens",
+    "Crocosmia_x_crocosmiflora" = "Crocosmia_sp",   # pollinator file name
     "Dunalia_brachyachanta" = "Dunalia_brachyacantha",
     "Heliconia_subata"      = "Heliconia_subulata",
     "Mascania_divaricata"   = "Mascagnia_divaricata",

@@ -5,12 +5,12 @@ Birds,opening diameter,0.411,0.146,2.814,0.007
 Birds,corolla length,-0.49,0.129,-3.802,<0.001
 Birds,dist. to anther,-0.144,0.129,-1.12,0.268
 Birds,dist. to stigma,-0.268,0.129,-2.083,0.042
-Bumblebees,(Intercept),-2.427,0.109,-22.29,<0.001
-Bumblebees,corolla width,0.152,0.118,1.289,0.207
-Bumblebees,opening diameter,0.327,0.157,2.089,0.045
-Bumblebees,corolla length,0.049,0.123,0.399,0.693
-Bumblebees,dist. to anther,-0.008,0.123,-0.062,0.951
-Bumblebees,dist. to stigma,-0.169,0.123,-1.38,0.178
+Bumblebees,(Intercept),-2.348,0.107,-21.936,<0.001
+Bumblebees,corolla width,0.12,0.105,1.14,0.262
+Bumblebees,opening diameter,0.255,0.134,1.896,0.066
+Bumblebees,corolla length,0.003,0.109,0.025,0.981
+Bumblebees,dist. to anther,-0.107,0.109,-0.983,0.332
+Bumblebees,dist. to stigma,-0.253,0.109,-2.333,0.026
 Butterflies,(Intercept),-2.262,0.157,-14.41,<0.001
 Butterflies,corolla width,0.071,0.06,1.189,0.247
 Butterflies,opening diameter,0.238,0.085,2.79,0.011

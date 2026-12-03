@@ -1,6 +1,6 @@
 model,term,df,AIC,dAIC
-Principal-pollinator model (slopes),No floral shape (baseline),12,172.2509953545212,0
-Principal-pollinator model (slopes),Floral shape (fixed effect),15,177.24250494186515,4.9915095873439554
-Principal-pollinator model (slopes),Floral shape (random intercept),13,174.25099535448848,1.9999999999672866
-Principal-pollinator model (slopes),Tubular vs non-tubular (fixed effect),13,174.24025887221524,1.9892635176940416
-Principal-pollinator model (slopes),Tubular vs non-tubular (random intercept),13,174.25099545456982,2.0000001000486236
+Principal-pollinator model (slopes),No floral shape (baseline),12,173.7360205630104,0
+Principal-pollinator model (slopes),Floral shape (fixed effect),15,178.71676612110076,4.980745558090348
+Principal-pollinator model (slopes),Floral shape (random intercept),13,175.7360206739039,2.0000001108934953
+Principal-pollinator model (slopes),Tubular vs non-tubular (fixed effect),13,175.72799645549253,1.9919758924821167
+Principal-pollinator model (slopes),Tubular vs non-tubular (random intercept),13,175.7360205627508,1.999999999740396

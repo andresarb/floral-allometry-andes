@@ -1,6 +1,6 @@
 pollinator_group,term,edf,Ref.df,F,p_value
 Birds,s(visitation_pct),0.105,4,0.048,0.29
-Bumblebees,s(visitation_pct),0.192,4,0.119,0.276
+Bumblebees,s(visitation_pct),0.472,4,0.57,0.191
 Butterflies,s(visitation_pct),0.009,4,0.008,0.301
 Flies,s(visitation_pct),0.689,4,5.248,0.092
 Honeybees,s(visitation_pct),0,4,0,0.457

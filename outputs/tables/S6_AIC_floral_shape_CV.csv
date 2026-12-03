@@ -4,8 +4,8 @@ Core trait model (CV),Floral shape (fixed effect),12,-819.1,-0.6
 Core trait model (CV),Floral shape (random intercept),10,-816.7,1.8
 Core trait model (CV),Tubular vs non-tubular (fixed effect),10,-818.6,-0.1
 Core trait model (CV),Tubular vs non-tubular (random intercept),10,-816.5,2
-Generalisation model (CV),No floral shape (baseline),10,-794.2,0
-Generalisation model (CV),Floral shape (fixed effect),13,-793.5,0.7
-Generalisation model (CV),Floral shape (random intercept),11,-792.2,2
-Generalisation model (CV),Tubular vs non-tubular (fixed effect),11,-794.8,-0.6
-Generalisation model (CV),Tubular vs non-tubular (random intercept),11,-792.2,2
+Generalisation model (CV),No floral shape (baseline),10,-812.9,0
+Generalisation model (CV),Floral shape (fixed effect),13,-812.4,0.5
+Generalisation model (CV),Floral shape (random intercept),11,-810.9,2
+Generalisation model (CV),Tubular vs non-tubular (fixed effect),11,-812.9,-0
+Generalisation model (CV),Tubular vs non-tubular (random intercept),11,-810.9,2

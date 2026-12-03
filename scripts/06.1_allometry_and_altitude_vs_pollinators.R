@@ -7,8 +7,6 @@
 # 3. Allometric slopes vs principal pollinator (group with the highest
 #    visitation rate in each population):
 #    slope ~ principal pollinator * slope type + (1 | species/population).
-# Crocosmia has different names in the morphology and pollinator files and is
-# not included in the pollinator analyses.
 
 #* Loads options and datasets ####
 source("scripts/00_setup.R")

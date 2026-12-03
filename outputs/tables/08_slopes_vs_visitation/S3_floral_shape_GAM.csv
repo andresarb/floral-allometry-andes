@@ -2,8 +2,8 @@ Pollinator group,Floral shape category,Reference (slopes),n (slopes),Estimate (s
 Birds,zygomorphic_tubular,actinomorphic_tubular,96,0.28,<0.001,actinomorphic_tubular,65,0.314,0.04
 Birds,actinomorphic_open,actinomorphic_tubular,96,0.238,0.058,actinomorphic_tubular,65,0.753,0.002
 Birds,zygomorphic_complex,actinomorphic_tubular,96,0.003,0.969,actinomorphic_tubular,65,0.004,0.982
-Bumblebees,actinomorphic_open,zygomorphic_tubular,74,0.078,0.387,zygomorphic_tubular,46,0.192,0.277
-Bumblebees,zygomorphic_complex,zygomorphic_tubular,74,-0.147,0.136,zygomorphic_tubular,46,-0.182,0.352
+Bumblebees,actinomorphic_open,zygomorphic_tubular,84,0.071,0.377,zygomorphic_tubular,52,0.115,0.56
+Bumblebees,zygomorphic_complex,zygomorphic_tubular,84,-0.151,0.095,zygomorphic_tubular,52,-0.259,0.248
 Butterflies,zygomorphic_tubular,actinomorphic_tubular,58,0.546,0.128,actinomorphic_tubular,37,0.486,0.327
 Butterflies,actinomorphic_open,actinomorphic_tubular,58,0.236,0.511,actinomorphic_tubular,37,0.233,0.636
 Butterflies,zygomorphic_complex,actinomorphic_tubular,58,0.19,0.594,actinomorphic_tubular,37,-0.203,0.681

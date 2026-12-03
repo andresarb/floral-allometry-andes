@@ -2,8 +2,8 @@ pollinator_group,term,n,reference_level,estimate,p_value
 Birds,flower_shapezygomorphic_tubular,65,actinomorphic_tubular,0.314,0.04
 Birds,flower_shapeactinomorphic_open,65,actinomorphic_tubular,0.753,0.002
 Birds,flower_shapezygomorphic_complex,65,actinomorphic_tubular,0.004,0.982
-Bumblebees,flower_shapeactinomorphic_open,46,zygomorphic_tubular,0.192,0.277
-Bumblebees,flower_shapezygomorphic_complex,46,zygomorphic_tubular,-0.182,0.352
+Bumblebees,flower_shapeactinomorphic_open,52,zygomorphic_tubular,0.115,0.56
+Bumblebees,flower_shapezygomorphic_complex,52,zygomorphic_tubular,-0.259,0.248
 Butterflies,flower_shapezygomorphic_tubular,37,actinomorphic_tubular,0.486,0.327
 Butterflies,flower_shapeactinomorphic_open,37,actinomorphic_tubular,0.233,0.636
 Butterflies,flower_shapezygomorphic_complex,37,actinomorphic_tubular,-0.203,0.681
