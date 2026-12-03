@@ -1,0 +1,9 @@
+Model,NumDF,DenDF,F value,p-value
+Pollinator group richness (n_groups),1,29,0.776,0.386
+Altitude,1,29,1.749,0.196
+Principal pollinator identity,5,25,0.554,0.734
+Eco-region,4,26,1.05,0.401
+Flower shape (tubular vs non-tubular),1,29,2.185,0.15
+Hansen-Houle i ~ pollinator group richness,1,9.8,0.101,0.757
+CR (tubular) ~ pollinator group richness,1,13,0.101,0.755
+CR (non-tubular) ~ pollinator group richness,1,14,0.264,0.615

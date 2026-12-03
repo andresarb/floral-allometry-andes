@@ -1,0 +1,11 @@
+Trait type,Predictor,Response,N populations,N species,Median slope,Slope IQR,Median SE,Median R2,Model mean slope,Model SE,SD total
+advertisement_on_advertisement,height_corolla,width_corolla,46,39,0.62,0.41 to 0.85,0.16,0.32,0.65,0.05,0.21
+advertisement_on_advertisement,width_corolla,height_corolla,46,39,0.63,0.27 to 0.73,0.14,0.32,0.55,0.05,0.25
+corolla_fit_on_advertisement,height_corolla,diameter_opening,18,15,0.24,0.14 to 0.62,0.19,0.06,0.39,0.08,0.22
+corolla_fit_on_advertisement,height_corolla,flower_length,38,32,0.18,0.05 to 0.44,0.17,0.06,0.25,0.05,0.22
+corolla_fit_on_advertisement,width_corolla,diameter_opening,17,15,0.43,0.23 to 0.66,0.21,0.12,0.42,0.11,0.33
+corolla_fit_on_advertisement,width_corolla,flower_length,37,32,0.19,0.09 to 0.40,0.16,0.12,0.26,0.05,0.24
+reproductive_fit_on_advertisement,height_corolla,dist_to_anther,41,35,0.14,0.02 to 0.53,0.23,0.06,0.28,0.06,0.29
+reproductive_fit_on_advertisement,height_corolla,dist_to_stigma,39,35,0.2,-0.01 to 0.41,0.21,0.07,0.3,0.07,0.39
+reproductive_fit_on_advertisement,width_corolla,dist_to_anther,40,35,0.23,0.04 to 0.49,0.21,0.07,0.24,0.06,0.3
+reproductive_fit_on_advertisement,width_corolla,dist_to_stigma,38,35,0.26,0.07 to 0.36,0.17,0.1,0.29,0.05,0.23

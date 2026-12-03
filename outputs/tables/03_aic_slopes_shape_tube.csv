@@ -1,0 +1,6 @@
+model,term,df,AIC,dAIC
+Core trait-type model (slopes),No floral shape (baseline),6,166.729780510252,0
+Core trait-type model (slopes),Floral shape (fixed effect),9,172.13733407760884,5.4075535673568424
+Core trait-type model (slopes),Floral shape (random intercept),7,168.72978050843906,1.9999999981870644
+Core trait-type model (slopes),Tubular vs non-tubular (fixed effect),7,168.68212160279887,1.9523410925468738
+Core trait-type model (slopes),Tubular vs non-tubular (random intercept),7,168.72978050461052,1.999999994358518

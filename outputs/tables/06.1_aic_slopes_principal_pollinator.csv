@@ -1,0 +1,4 @@
+df,AIC,model,dAIC
+6,163.41254028716693,trait type only,0
+12,172.2509953545212,+ principal pollinator,8.83845506735426
+22,172.74888407244373,+ principal pollinator x trait type,9.336343785276796

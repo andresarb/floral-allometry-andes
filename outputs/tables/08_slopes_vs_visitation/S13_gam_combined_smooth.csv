@@ -1,0 +1,43 @@
+pollinator_group,slope_term,slope_edf,slope_Ref.df,slope_F,slope_p_value,cv_term,cv_edf,cv_Ref.df,cv_F,cv_p_value,lmm_n_pops,lmm_share_x_type_F,lmm_share_x_type_p
+Birds,s(visitation_pct),0.105,4,0.048,0.29,s(visitation_pct):traitheight_corolla,0,4,0,0.328,11,1.249,0.292
+Birds,s(visitation_pct),0.105,4,0.048,0.29,s(visitation_pct):traitwidth_corolla,0,4,0,0.674,11,1.249,0.292
+Birds,s(visitation_pct),0.105,4,0.048,0.29,s(visitation_pct):traitdiameter_opening,0,4,0,0.604,11,1.249,0.292
+Birds,s(visitation_pct),0.105,4,0.048,0.29,s(visitation_pct):traitflower_length,0.714,4,0.767,0.097,11,1.249,0.292
+Birds,s(visitation_pct),0.105,4,0.048,0.29,s(visitation_pct):traitdist_to_anther,0,4,0,0.873,11,1.249,0.292
+Birds,s(visitation_pct),0.105,4,0.048,0.29,s(visitation_pct):traitdist_to_stigma,0.46,4,0.279,0.181,11,1.249,0.292
+Bumblebees,s(visitation_pct),0.192,4,0.119,0.276,s(visitation_pct):traitheight_corolla,0,4,0,0.447,9,6.41,0.003
+Bumblebees,s(visitation_pct),0.192,4,0.119,0.276,s(visitation_pct):traitwidth_corolla,0,4,0,0.762,9,6.41,0.003
+Bumblebees,s(visitation_pct),0.192,4,0.119,0.276,s(visitation_pct):traitdiameter_opening,0.565,3,0.551,0.156,9,6.41,0.003
+Bumblebees,s(visitation_pct),0.192,4,0.119,0.276,s(visitation_pct):traitflower_length,0,4,0,0.924,9,6.41,0.003
+Bumblebees,s(visitation_pct),0.192,4,0.119,0.276,s(visitation_pct):traitdist_to_anther,1.659,4,3.423,0.012,9,6.41,0.003
+Bumblebees,s(visitation_pct),0.192,4,0.119,0.276,s(visitation_pct):traitdist_to_stigma,1.19,4,3.653,0.004,9,6.41,0.003
+Butterflies,s(visitation_pct),0.009,4,0.008,0.301,s(visitation_pct):traitheight_corolla,0.949,4,1.44,0.057,8,0.528,0.594
+Butterflies,s(visitation_pct),0.009,4,0.008,0.301,s(visitation_pct):traitwidth_corolla,0,4,0,0.377,8,0.528,0.594
+Butterflies,s(visitation_pct),0.009,4,0.008,0.301,s(visitation_pct):traitdiameter_opening,0,3,0,0.987,8,0.528,0.594
+Butterflies,s(visitation_pct),0.009,4,0.008,0.301,s(visitation_pct):traitflower_length,1.869,4,11.186,0.001,8,0.528,0.594
+Butterflies,s(visitation_pct),0.009,4,0.008,0.301,s(visitation_pct):traitdist_to_anther,0,4,0,0.653,8,0.528,0.594
+Butterflies,s(visitation_pct),0.009,4,0.008,0.301,s(visitation_pct):traitdist_to_stigma,0.901,4,1.177,0.069,8,0.528,0.594
+Flies,s(visitation_pct),0.689,4,5.248,0.092,s(visitation_pct):traitheight_corolla,0,4,0,0.82,15,0.979,0.38
+Flies,s(visitation_pct),0.689,4,5.248,0.092,s(visitation_pct):traitwidth_corolla,0.742,4,0.808,0.114,15,0.979,0.38
+Flies,s(visitation_pct),0.689,4,5.248,0.092,s(visitation_pct):traitdiameter_opening,0,4,0,0.953,15,0.979,0.38
+Flies,s(visitation_pct),0.689,4,5.248,0.092,s(visitation_pct):traitflower_length,1.037,4,1.897,0.027,15,0.979,0.38
+Flies,s(visitation_pct),0.689,4,5.248,0.092,s(visitation_pct):traitdist_to_anther,0.97,4,1.306,0.056,15,0.979,0.38
+Flies,s(visitation_pct),0.689,4,5.248,0.092,s(visitation_pct):traitdist_to_stigma,0,4,0,0.593,15,0.979,0.38
+Honeybees,s(visitation_pct),0,4,0,0.457,s(visitation_pct):traitheight_corolla,0,4,0,0.36,18,1.696,0.188
+Honeybees,s(visitation_pct),0,4,0,0.457,s(visitation_pct):traitwidth_corolla,0,4,0,0.999,18,1.696,0.188
+Honeybees,s(visitation_pct),0,4,0,0.457,s(visitation_pct):traitdiameter_opening,0,4,0,0.605,18,1.696,0.188
+Honeybees,s(visitation_pct),0,4,0,0.457,s(visitation_pct):traitflower_length,0,4,0,0.641,18,1.696,0.188
+Honeybees,s(visitation_pct),0,4,0,0.457,s(visitation_pct):traitdist_to_anther,0,4,0,0.678,18,1.696,0.188
+Honeybees,s(visitation_pct),0,4,0,0.457,s(visitation_pct):traitdist_to_stigma,0.228,4,0.092,0.239,18,1.696,0.188
+Wasps,s(visitation_pct),0,4,0,0.326,s(visitation_pct):traitheight_corolla,0,4,0,0.945,8,1.898,0.16
+Wasps,s(visitation_pct),0,4,0,0.326,s(visitation_pct):traitwidth_corolla,0,4,0,0.575,8,1.898,0.16
+Wasps,s(visitation_pct),0,4,0,0.326,s(visitation_pct):traitdiameter_opening,0,4,0,0.959,8,1.898,0.16
+Wasps,s(visitation_pct),0,4,0,0.326,s(visitation_pct):traitflower_length,0.956,4,5.043,0.002,8,1.898,0.16
+Wasps,s(visitation_pct),0,4,0,0.326,s(visitation_pct):traitdist_to_anther,0.798,4,1.445,0.043,8,1.898,0.16
+Wasps,s(visitation_pct),0,4,0,0.326,s(visitation_pct):traitdist_to_stigma,1.94,4,9.047,<0.001,8,1.898,0.16
+Wild bees,s(visitation_pct),0,4,0,0.579,s(visitation_pct):traitheight_corolla,0,4,0,0.4,28,3.022,0.051
+Wild bees,s(visitation_pct),0,4,0,0.579,s(visitation_pct):traitwidth_corolla,0,4,0,0.858,28,3.022,0.051
+Wild bees,s(visitation_pct),0,4,0,0.579,s(visitation_pct):traitdiameter_opening,0,4,0,0.464,28,3.022,0.051
+Wild bees,s(visitation_pct),0,4,0,0.579,s(visitation_pct):traitflower_length,0,4,0,0.785,28,3.022,0.051
+Wild bees,s(visitation_pct),0,4,0,0.579,s(visitation_pct):traitdist_to_anther,0,4,0,0.756,28,3.022,0.051
+Wild bees,s(visitation_pct),0,4,0,0.579,s(visitation_pct):traitdist_to_stigma,0,4,0,0.564,28,3.022,0.051

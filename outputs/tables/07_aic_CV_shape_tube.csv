@@ -1,0 +1,6 @@
+model,term,df,AIC,dAIC
+Generalisation model (CV),No floral shape (baseline),10,-794.18354999972,0
+Generalisation model (CV),Floral shape (fixed effect),13,-793.5096283148222,0.6739216848977776
+Generalisation model (CV),Floral shape (random intercept),11,-792.1932804268646,1.990269572855368
+Generalisation model (CV),Tubular vs non-tubular (fixed effect),11,-794.751155609159,-0.567605609439056
+Generalisation model (CV),Tubular vs non-tubular (random intercept),11,-792.2236833053015,1.9598666944184515

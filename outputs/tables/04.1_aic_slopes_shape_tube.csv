@@ -1,0 +1,6 @@
+model,term,df,AIC,dAIC
+Altitude model (slopes),No floral shape (baseline),7,168.66749139440913,0
+Altitude model (slopes),Floral shape (fixed effect),10,174.03895315255897,5.371461758149849
+Altitude model (slopes),Floral shape (random intercept),8,170.66749139294552,1.9999999985363957
+Altitude model (slopes),Tubular vs non-tubular (fixed effect),8,170.61862438509803,1.9511329906889046
+Altitude model (slopes),Tubular vs non-tubular (random intercept),8,170.66749144216573,2.0000000477566005

@@ -1,0 +1,21 @@
+Pollinator group,Floral shape category,Reference (slopes),n (slopes),Estimate (slopes),p (slopes),Reference (CV),n (CV),Estimate (CV),p (CV)
+Birds,zygomorphic_tubular,actinomorphic_tubular,96,0.28,<0.001,actinomorphic_tubular,65,0.314,0.04
+Birds,actinomorphic_open,actinomorphic_tubular,96,0.238,0.058,actinomorphic_tubular,65,0.753,0.002
+Birds,zygomorphic_complex,actinomorphic_tubular,96,0.003,0.969,actinomorphic_tubular,65,0.004,0.982
+Bumblebees,actinomorphic_open,zygomorphic_tubular,74,0.078,0.387,zygomorphic_tubular,46,0.192,0.277
+Bumblebees,zygomorphic_complex,zygomorphic_tubular,74,-0.147,0.136,zygomorphic_tubular,46,-0.182,0.352
+Butterflies,zygomorphic_tubular,actinomorphic_tubular,58,0.546,0.128,actinomorphic_tubular,37,0.486,0.327
+Butterflies,actinomorphic_open,actinomorphic_tubular,58,0.236,0.511,actinomorphic_tubular,37,0.233,0.636
+Butterflies,zygomorphic_complex,actinomorphic_tubular,58,0.19,0.594,actinomorphic_tubular,37,-0.203,0.681
+Flies,zygomorphic_tubular,actinomorphic_tubular,98,0.198,0.371,actinomorphic_tubular,68,0.55,0.033
+Flies,actinomorphic_open,actinomorphic_tubular,98,0.058,0.778,actinomorphic_tubular,68,0.433,0.077
+Flies,zygomorphic_complex,actinomorphic_tubular,98,0.036,0.863,actinomorphic_tubular,68,0.587,0.023
+Honeybees,zygomorphic_tubular,actinomorphic_tubular,134,0.204,0.29,actinomorphic_tubular,89,0.394,0.045
+Honeybees,actinomorphic_open,actinomorphic_tubular,134,0.108,0.54,actinomorphic_tubular,89,0.239,0.177
+Honeybees,zygomorphic_complex,actinomorphic_tubular,134,-0.068,0.738,actinomorphic_tubular,89,0.286,0.176
+Wasps,zygomorphic_tubular,actinomorphic_tubular,60,0.568,0.171,actinomorphic_tubular,38,0.844,<0.001
+Wasps,actinomorphic_open,actinomorphic_tubular,60,0.157,0.633,actinomorphic_tubular,38,0.05,0.747
+Wasps,zygomorphic_complex,actinomorphic_tubular,60,-0.008,0.981,actinomorphic_tubular,38,0.14,0.385
+Wild bees,zygomorphic_tubular,actinomorphic_tubular,228,-0.036,0.838,actinomorphic_tubular,154,0.261,0.105
+Wild bees,actinomorphic_open,actinomorphic_tubular,228,-0.004,0.979,actinomorphic_tubular,154,0.278,0.066
+Wild bees,zygomorphic_complex,actinomorphic_tubular,228,0.085,0.591,actinomorphic_tubular,154,0.428,0.007

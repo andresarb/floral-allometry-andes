@@ -1,0 +1,15 @@
+contrast,principal_pollinator,estimate,SE,df,t.ratio,p.value,n_pops,reliable
+corolla_fit_on_advertisement - advertisement_on_advertisement,Birds,-0.1957834958588195,0.09218211391770424,288.3092925405654,-2.123877263582885,0.06512750783158805,8,TRUE
+reproductive_fit_on_advertisement - advertisement_on_advertisement,Birds,-0.36534991974094794,0.08803939413506827,286.55100626451116,-4.14984591080256,8.742878704093293e-5,8,TRUE
+corolla_fit_on_advertisement - advertisement_on_advertisement,Bumblebees,-0.5088274610879965,0.14049210667267845,285.70625296885873,-3.621751236697402,6.861146776737659e-4,3,FALSE
+reproductive_fit_on_advertisement - advertisement_on_advertisement,Bumblebees,-0.6659916663201109,0.1353427471797729,284.5643543132875,-4.920778395575851,2.918361124537583e-6,3,FALSE
+corolla_fit_on_advertisement - advertisement_on_advertisement,Butterflies,-0.0683126724194997,0.23442051455131602,284.5643543132875,-0.2914108116785388,0.9269898811853039,1,FALSE
+reproductive_fit_on_advertisement - advertisement_on_advertisement,Butterflies,-0.04774132652923674,0.234420514551316,284.5643543132875,-0.20365677731155177,0.9599985484391251,1,FALSE
+corolla_fit_on_advertisement - advertisement_on_advertisement,Flies,-0.3087383293249297,0.25286086097011573,284.37030924898,-1.2209810887317107,0.3735626718457843,3,FALSE
+reproductive_fit_on_advertisement - advertisement_on_advertisement,Flies,-0.5092415238992003,0.2135906266585223,245.40046419798267,-2.384194156204005,0.03425574458133385,3,FALSE
+corolla_fit_on_advertisement - advertisement_on_advertisement,Honeybees,-0.25723193594750154,0.08400534666249322,295.02939284328943,-3.062090047446357,0.004713821286309261,10,TRUE
+reproductive_fit_on_advertisement - advertisement_on_advertisement,Honeybees,-0.2653771914695377,0.07801376859626921,296.48521004561445,-3.4016712209212336,0.0015054706261787842,10,TRUE
+corolla_fit_on_advertisement - advertisement_on_advertisement,Wasps,NA,NA,NA,NA,NA,1,FALSE
+reproductive_fit_on_advertisement - advertisement_on_advertisement,Wasps,NA,NA,NA,NA,NA,1,FALSE
+corolla_fit_on_advertisement - advertisement_on_advertisement,Wild bees,-0.24095611190094507,0.06497636116343955,294.968171382938,-3.7083657438872493,4.943955889206153e-4,18,TRUE
+reproductive_fit_on_advertisement - advertisement_on_advertisement,Wild bees,-0.173327704848175,0.056426288552509855,290.8917084919692,-3.071754483495359,0.0045750780278985825,18,TRUE

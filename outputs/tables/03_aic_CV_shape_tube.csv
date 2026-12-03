@@ -1,0 +1,6 @@
+model,term,df,AIC,dAIC
+Core trait model (CV),No floral shape (baseline),9,-818.5089652297372,0
+Core trait model (CV),Floral shape (fixed effect),12,-819.0625037112482,-0.553538481510941
+Core trait model (CV),Floral shape (random intercept),10,-816.6819394217382,1.8270258079990072
+Core trait model (CV),Tubular vs non-tubular (fixed effect),10,-818.6073137615839,-0.09834853184668191
+Core trait model (CV),Tubular vs non-tubular (random intercept),10,-816.5089635086376,2.0000017210995793

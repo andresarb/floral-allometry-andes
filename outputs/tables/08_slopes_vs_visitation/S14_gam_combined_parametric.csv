@@ -1,0 +1,43 @@
+pollinator_group,slope_term,slope_Estimate,slope_Std.Error,slope_t_value,slope_p_value,cv_term,cv_Estimate,cv_Std.Error,cv_t_value,cv_p_value
+Birds,(Intercept),0.523,0.08,6.571,<0.001,(Intercept),-2.264,0.126,-17.991,<0.001
+Birds,corolla fit on advertisement,-0.204,0.083,-2.448,0.016,corolla width,0.064,0.135,0.477,0.635
+Birds,reproductive fit on advertisement,-0.32,0.08,-4.01,<0.001,opening diameter,0.411,0.146,2.814,0.007
+Birds,NA,NA,NA,NA,NA,corolla length,-0.49,0.129,-3.802,<0.001
+Birds,NA,NA,NA,NA,NA,dist. to anther,-0.144,0.129,-1.12,0.268
+Birds,NA,NA,NA,NA,NA,dist. to stigma,-0.268,0.129,-2.083,0.042
+Bumblebees,(Intercept),0.595,0.065,9.177,<0.001,(Intercept),-2.427,0.109,-22.29,<0.001
+Bumblebees,corolla fit on advertisement,-0.249,0.074,-3.346,0.001,corolla width,0.152,0.118,1.289,0.207
+Bumblebees,reproductive fit on advertisement,-0.344,0.07,-4.914,<0.001,opening diameter,0.327,0.157,2.089,0.045
+Bumblebees,NA,NA,NA,NA,NA,corolla length,0.049,0.123,0.399,0.693
+Bumblebees,NA,NA,NA,NA,NA,dist. to anther,-0.008,0.123,-0.062,0.951
+Bumblebees,NA,NA,NA,NA,NA,dist. to stigma,-0.169,0.123,-1.38,0.178
+Butterflies,(Intercept),0.485,0.118,4.107,<0.001,(Intercept),-2.262,0.157,-14.41,<0.001
+Butterflies,corolla fit on advertisement,-0.025,0.077,-0.318,0.752,corolla width,0.071,0.06,1.189,0.247
+Butterflies,reproductive fit on advertisement,-0.123,0.073,-1.696,0.096,opening diameter,0.238,0.085,2.79,0.011
+Butterflies,NA,NA,NA,NA,NA,corolla length,0.113,0.066,1.708,0.102
+Butterflies,NA,NA,NA,NA,NA,dist. to anther,0.21,0.066,3.164,0.005
+Butterflies,NA,NA,NA,NA,NA,dist. to stigma,0.076,0.066,1.148,0.263
+Flies,(Intercept),0.611,0.068,8.973,<0.001,(Intercept),-2.306,0.095,-24.173,<0.001
+Flies,corolla fit on advertisement,-0.12,0.075,-1.591,0.115,corolla width,0.215,0.089,2.429,0.019
+Flies,reproductive fit on advertisement,-0.262,0.066,-3.939,<0.001,opening diameter,0.48,0.134,3.582,<0.001
+Flies,NA,NA,NA,NA,NA,corolla length,-0.014,0.103,-0.133,0.895
+Flies,NA,NA,NA,NA,NA,dist. to anther,0.244,0.098,2.495,0.016
+Flies,NA,NA,NA,NA,NA,dist. to stigma,0.164,0.1,1.638,0.108
+Honeybees,(Intercept),0.587,0.068,8.679,<0.001,(Intercept),-2.191,0.089,-24.747,<0.001
+Honeybees,corolla fit on advertisement,-0.217,0.067,-3.23,0.002,corolla width,0.078,0.1,0.781,0.437
+Honeybees,reproductive fit on advertisement,-0.275,0.062,-4.468,<0.001,opening diameter,0.375,0.14,2.679,0.009
+Honeybees,NA,NA,NA,NA,NA,corolla length,-0.172,0.107,-1.606,0.113
+Honeybees,NA,NA,NA,NA,NA,dist. to anther,0.027,0.105,0.253,0.801
+Honeybees,NA,NA,NA,NA,NA,dist. to stigma,-0.072,0.107,-0.67,0.505
+Wasps,(Intercept),0.461,0.114,4.056,<0.001,(Intercept),-2.265,0.129,-17.566,<0.001
+Wasps,corolla fit on advertisement,-0.023,0.083,-0.28,0.78,corolla width,0.069,0.12,0.575,0.571
+Wasps,reproductive fit on advertisement,-0.147,0.072,-2.035,0.047,opening diameter,0.287,0.201,1.43,0.166
+Wasps,NA,NA,NA,NA,NA,corolla length,-0.146,0.15,-0.972,0.342
+Wasps,NA,NA,NA,NA,NA,dist. to anther,0.156,0.133,1.173,0.253
+Wasps,NA,NA,NA,NA,NA,dist. to stigma,-0.333,0.362,-0.92,0.368
+Wild bees,(Intercept),0.542,0.059,9.114,<0.001,(Intercept),-2.296,0.079,-29.111,<0.001
+Wild bees,corolla fit on advertisement,-0.235,0.055,-4.294,<0.001,corolla width,0.117,0.091,1.283,0.202
+Wild bees,reproductive fit on advertisement,-0.23,0.049,-4.694,<0.001,opening diameter,0.462,0.123,3.765,<0.001
+Wild bees,NA,NA,NA,NA,NA,corolla length,-0.041,0.093,-0.445,0.657
+Wild bees,NA,NA,NA,NA,NA,dist. to anther,0.139,0.09,1.546,0.125
+Wild bees,NA,NA,NA,NA,NA,dist. to stigma,0.055,0.091,0.61,0.543

@@ -1,0 +1,372 @@
+species,population,altitude,pollinator_group,share
+Agalinis_bangii,Pasando_Quillawaya,3476,Birds,1
+Agalinis_bangii,Pasando_Quillawaya,3476,Bumblebees,0
+Agalinis_bangii,Pasando_Quillawaya,3476,Butterflies,0
+Agalinis_bangii,Pasando_Quillawaya,3476,Flies,0
+Agalinis_bangii,Pasando_Quillawaya,3476,Honeybees,0
+Agalinis_bangii,Pasando_Quillawaya,3476,Wasps,0
+Agalinis_bangii,Pasando_Quillawaya,3476,Wild bees,0
+Aloe_sp,Jardin_botanico_1,3281,Birds,0.02727272727272727
+Aloe_sp,Jardin_botanico_1,3281,Bumblebees,0
+Aloe_sp,Jardin_botanico_1,3281,Butterflies,0
+Aloe_sp,Jardin_botanico_1,3281,Flies,0
+Aloe_sp,Jardin_botanico_1,3281,Honeybees,0.9545454545454546
+Aloe_sp,Jardin_botanico_1,3281,Wasps,0
+Aloe_sp,Jardin_botanico_1,3281,Wild bees,0.01818181818181818
+Byrsonima_crassifolia,ca_mirador_2,1857,Birds,0
+Byrsonima_crassifolia,ca_mirador_2,1857,Bumblebees,0
+Byrsonima_crassifolia,ca_mirador_2,1857,Butterflies,0
+Byrsonima_crassifolia,ca_mirador_2,1857,Flies,0
+Byrsonima_crassifolia,ca_mirador_2,1857,Honeybees,0
+Byrsonima_crassifolia,ca_mirador_2,1857,Wasps,0
+Byrsonima_crassifolia,ca_mirador_2,1857,Wild bees,1
+Caiophora_chuquitensis,Represa_EPSAS,4366,Birds,0.8620689655172413
+Caiophora_chuquitensis,Represa_EPSAS,4366,Bumblebees,0
+Caiophora_chuquitensis,Represa_EPSAS,4366,Butterflies,0
+Caiophora_chuquitensis,Represa_EPSAS,4366,Flies,0.06896551724137931
+Caiophora_chuquitensis,Represa_EPSAS,4366,Honeybees,0
+Caiophora_chuquitensis,Represa_EPSAS,4366,Wasps,0
+Caiophora_chuquitensis,Represa_EPSAS,4366,Wild bees,0.06896551724137931
+Calceolaria_buchtieniana,Pasando_Ninimuyami,3781,Birds,0
+Calceolaria_buchtieniana,Pasando_Ninimuyami,3781,Bumblebees,0.3157894736842105
+Calceolaria_buchtieniana,Pasando_Ninimuyami,3781,Butterflies,0
+Calceolaria_buchtieniana,Pasando_Ninimuyami,3781,Flies,0.10526315789473684
+Calceolaria_buchtieniana,Pasando_Ninimuyami,3781,Honeybees,0.10526315789473684
+Calceolaria_buchtieniana,Pasando_Ninimuyami,3781,Wasps,0.15789473684210525
+Calceolaria_buchtieniana,Pasando_Ninimuyami,3781,Wild bees,0.3157894736842105
+Cassia_fistula,Pasando_Caranavi_1,723,Birds,0
+Cassia_fistula,Pasando_Caranavi_1,723,Bumblebees,0
+Cassia_fistula,Pasando_Caranavi_1,723,Butterflies,0
+Cassia_fistula,Pasando_Caranavi_1,723,Flies,0.04504504504504504
+Cassia_fistula,Pasando_Caranavi_1,723,Honeybees,0
+Cassia_fistula,Pasando_Caranavi_1,723,Wasps,0
+Cassia_fistula,Pasando_Caranavi_1,723,Wild bees,0.954954954954955
+Cavendishia_bracteata,Death_road_1,2510,Birds,0.47701149425287354
+Cavendishia_bracteata,Death_road_1,2510,Bumblebees,0
+Cavendishia_bracteata,Death_road_1,2510,Butterflies,0
+Cavendishia_bracteata,Death_road_1,2510,Flies,0
+Cavendishia_bracteata,Death_road_1,2510,Honeybees,0
+Cavendishia_bracteata,Death_road_1,2510,Wasps,0
+Cavendishia_bracteata,Death_road_1,2510,Wild bees,0.5229885057471264
+Cavendishia_pubescens,30_min_from_Sandillani,1941,Birds,0.5
+Cavendishia_pubescens,30_min_from_Sandillani,1941,Bumblebees,0
+Cavendishia_pubescens,30_min_from_Sandillani,1941,Butterflies,0
+Cavendishia_pubescens,30_min_from_Sandillani,1941,Flies,0
+Cavendishia_pubescens,30_min_from_Sandillani,1941,Honeybees,0
+Cavendishia_pubescens,30_min_from_Sandillani,1941,Wasps,0
+Cavendishia_pubescens,30_min_from_Sandillani,1941,Wild bees,0.5
+Centrosema_sp,Camino_a_Guanay,523,Birds,0
+Centrosema_sp,Camino_a_Guanay,523,Bumblebees,0
+Centrosema_sp,Camino_a_Guanay,523,Butterflies,0
+Centrosema_sp,Camino_a_Guanay,523,Flies,0
+Centrosema_sp,Camino_a_Guanay,523,Honeybees,0
+Centrosema_sp,Camino_a_Guanay,523,Wasps,0.049586776859504134
+Centrosema_sp,Camino_a_Guanay,523,Wild bees,0.9504132231404959
+Chuquiraga_jussieui,Camino_a_Palca_3,4179,Birds,0
+Chuquiraga_jussieui,Camino_a_Palca_3,4179,Bumblebees,0
+Chuquiraga_jussieui,Camino_a_Palca_3,4179,Butterflies,0
+Chuquiraga_jussieui,Camino_a_Palca_3,4179,Flies,1
+Chuquiraga_jussieui,Camino_a_Palca_3,4179,Honeybees,0
+Chuquiraga_jussieui,Camino_a_Palca_3,4179,Wasps,0
+Chuquiraga_jussieui,Camino_a_Palca_3,4179,Wild bees,0
+Clinopodium_bolivianum,Camino_a_Palca_2,4179,Birds,0
+Clinopodium_bolivianum,Camino_a_Palca_2,4179,Bumblebees,0
+Clinopodium_bolivianum,Camino_a_Palca_2,4179,Butterflies,0.03278688524590164
+Clinopodium_bolivianum,Camino_a_Palca_2,4179,Flies,0.06967213114754098
+Clinopodium_bolivianum,Camino_a_Palca_2,4179,Honeybees,0.8278688524590164
+Clinopodium_bolivianum,Camino_a_Palca_2,4179,Wasps,0.00819672131147541
+Clinopodium_bolivianum,Camino_a_Palca_2,4179,Wild bees,0.06147540983606557
+Clinopodium_bolivianum,Hampaturi_alto_3,4355,Birds,0
+Clinopodium_bolivianum,Hampaturi_alto_3,4355,Bumblebees,0.046511627906976744
+Clinopodium_bolivianum,Hampaturi_alto_3,4355,Butterflies,0
+Clinopodium_bolivianum,Hampaturi_alto_3,4355,Flies,0.4186046511627907
+Clinopodium_bolivianum,Hampaturi_alto_3,4355,Honeybees,0.45348837209302323
+Clinopodium_bolivianum,Hampaturi_alto_3,4355,Wasps,0
+Clinopodium_bolivianum,Hampaturi_alto_3,4355,Wild bees,0.08139534883720931
+Cobaea_scandens,15_min_from_Sandillani_towards_Chairo,1988,Birds,0
+Cobaea_scandens,15_min_from_Sandillani_towards_Chairo,1988,Bumblebees,0
+Cobaea_scandens,15_min_from_Sandillani_towards_Chairo,1988,Butterflies,0
+Cobaea_scandens,15_min_from_Sandillani_towards_Chairo,1988,Flies,0
+Cobaea_scandens,15_min_from_Sandillani_towards_Chairo,1988,Honeybees,0
+Cobaea_scandens,15_min_from_Sandillani_towards_Chairo,1988,Wasps,0
+Cobaea_scandens,15_min_from_Sandillani_towards_Chairo,1988,Wild bees,1
+Collaea_speciosa,Camino_a_Chulumani_2,2912,Birds,0.04143126177024482
+Collaea_speciosa,Camino_a_Chulumani_2,2912,Bumblebees,0
+Collaea_speciosa,Camino_a_Chulumani_2,2912,Butterflies,0
+Collaea_speciosa,Camino_a_Chulumani_2,2912,Flies,0
+Collaea_speciosa,Camino_a_Chulumani_2,2912,Honeybees,0.839924670433145
+Collaea_speciosa,Camino_a_Chulumani_2,2912,Wasps,0
+Collaea_speciosa,Camino_a_Chulumani_2,2912,Wild bees,0.11864406779661017
+Crocosmia_x_crocosmiflora,Death_road_2,2375,Birds,0
+Crocosmia_x_crocosmiflora,Death_road_2,2375,Bumblebees,1
+Crocosmia_x_crocosmiflora,Death_road_2,2375,Butterflies,0
+Crocosmia_x_crocosmiflora,Death_road_2,2375,Flies,0
+Crocosmia_x_crocosmiflora,Death_road_2,2375,Honeybees,0
+Crocosmia_x_crocosmiflora,Death_road_2,2375,Wasps,0
+Crocosmia_x_crocosmiflora,Death_road_2,2375,Wild bees,0
+Cuphea_sp,10_min_pasando_cruce_Choro_1,1983,Birds,0.25
+Cuphea_sp,10_min_pasando_cruce_Choro_1,1983,Bumblebees,0
+Cuphea_sp,10_min_pasando_cruce_Choro_1,1983,Butterflies,0
+Cuphea_sp,10_min_pasando_cruce_Choro_1,1983,Flies,0.5
+Cuphea_sp,10_min_pasando_cruce_Choro_1,1983,Honeybees,0
+Cuphea_sp,10_min_pasando_cruce_Choro_1,1983,Wasps,0
+Cuphea_sp,10_min_pasando_cruce_Choro_1,1983,Wild bees,0.25
+Cuphea_sp,10_min_pasando_cruce_Choro_2,1991,Birds,0
+Cuphea_sp,10_min_pasando_cruce_Choro_2,1991,Bumblebees,0
+Cuphea_sp,10_min_pasando_cruce_Choro_2,1991,Butterflies,0
+Cuphea_sp,10_min_pasando_cruce_Choro_2,1991,Flies,0
+Cuphea_sp,10_min_pasando_cruce_Choro_2,1991,Honeybees,0
+Cuphea_sp,10_min_pasando_cruce_Choro_2,1991,Wasps,0
+Cuphea_sp,10_min_pasando_cruce_Choro_2,1991,Wild bees,1
+Cynoglossum_amabile,Hampaturi_bajo,3968,Birds,0
+Cynoglossum_amabile,Hampaturi_bajo,3968,Bumblebees,0
+Cynoglossum_amabile,Hampaturi_bajo,3968,Butterflies,0
+Cynoglossum_amabile,Hampaturi_bajo,3968,Flies,0
+Cynoglossum_amabile,Hampaturi_bajo,3968,Honeybees,1
+Cynoglossum_amabile,Hampaturi_bajo,3968,Wasps,0
+Cynoglossum_amabile,Hampaturi_bajo,3968,Wild bees,0
+Dalechampia_heteromorpha,Al_lado_Hotel_Villa_Verde_4,931,Birds,0
+Dalechampia_heteromorpha,Al_lado_Hotel_Villa_Verde_4,931,Bumblebees,0
+Dalechampia_heteromorpha,Al_lado_Hotel_Villa_Verde_4,931,Butterflies,0
+Dalechampia_heteromorpha,Al_lado_Hotel_Villa_Verde_4,931,Flies,0
+Dalechampia_heteromorpha,Al_lado_Hotel_Villa_Verde_4,931,Honeybees,0
+Dalechampia_heteromorpha,Al_lado_Hotel_Villa_Verde_4,931,Wasps,0
+Dalechampia_heteromorpha,Al_lado_Hotel_Villa_Verde_4,931,Wild bees,1
+Dalechampia_scandens,Al_lado_Hotel_Villa_Verde_3,931,Birds,0
+Dalechampia_scandens,Al_lado_Hotel_Villa_Verde_3,931,Bumblebees,0
+Dalechampia_scandens,Al_lado_Hotel_Villa_Verde_3,931,Butterflies,0
+Dalechampia_scandens,Al_lado_Hotel_Villa_Verde_3,931,Flies,0
+Dalechampia_scandens,Al_lado_Hotel_Villa_Verde_3,931,Honeybees,0
+Dalechampia_scandens,Al_lado_Hotel_Villa_Verde_3,931,Wasps,0
+Dalechampia_scandens,Al_lado_Hotel_Villa_Verde_3,931,Wild bees,1
+Desmodium_uncinatum,Estacion_Tunquini,1478,Birds,0
+Desmodium_uncinatum,Estacion_Tunquini,1478,Bumblebees,0
+Desmodium_uncinatum,Estacion_Tunquini,1478,Butterflies,0.006097560975609756
+Desmodium_uncinatum,Estacion_Tunquini,1478,Flies,0
+Desmodium_uncinatum,Estacion_Tunquini,1478,Honeybees,0
+Desmodium_uncinatum,Estacion_Tunquini,1478,Wasps,0
+Desmodium_uncinatum,Estacion_Tunquini,1478,Wild bees,0.9939024390243902
+Distimake_tuberosus,Al_lado_Hotel_Villa_Verde_2,931,Birds,0
+Distimake_tuberosus,Al_lado_Hotel_Villa_Verde_2,931,Bumblebees,0
+Distimake_tuberosus,Al_lado_Hotel_Villa_Verde_2,931,Butterflies,0
+Distimake_tuberosus,Al_lado_Hotel_Villa_Verde_2,931,Flies,0
+Distimake_tuberosus,Al_lado_Hotel_Villa_Verde_2,931,Honeybees,0
+Distimake_tuberosus,Al_lado_Hotel_Villa_Verde_2,931,Wasps,0
+Distimake_tuberosus,Al_lado_Hotel_Villa_Verde_2,931,Wild bees,1
+Dunalia_brachyacantha,Jardin_botanico_herbario_26,3366,Birds,0
+Dunalia_brachyacantha,Jardin_botanico_herbario_26,3366,Bumblebees,0
+Dunalia_brachyacantha,Jardin_botanico_herbario_26,3366,Butterflies,0
+Dunalia_brachyacantha,Jardin_botanico_herbario_26,3366,Flies,0.05128205128205128
+Dunalia_brachyacantha,Jardin_botanico_herbario_26,3366,Honeybees,0.358974358974359
+Dunalia_brachyacantha,Jardin_botanico_herbario_26,3366,Wasps,0
+Dunalia_brachyacantha,Jardin_botanico_herbario_26,3366,Wild bees,0.5897435897435898
+Erythrina_poeppigiana,Camino_a_Covendo,438,Birds,0.8878504672897196
+Erythrina_poeppigiana,Camino_a_Covendo,438,Bumblebees,0.009345794392523364
+Erythrina_poeppigiana,Camino_a_Covendo,438,Butterflies,0.102803738317757
+Erythrina_poeppigiana,Camino_a_Covendo,438,Flies,0
+Erythrina_poeppigiana,Camino_a_Covendo,438,Honeybees,0
+Erythrina_poeppigiana,Camino_a_Covendo,438,Wasps,0
+Erythrina_poeppigiana,Camino_a_Covendo,438,Wild bees,0
+Heliconia_subulata,Entre_Huancane_Villa_Mendoza_3,2129,Birds,1
+Heliconia_subulata,Entre_Huancane_Villa_Mendoza_3,2129,Bumblebees,0
+Heliconia_subulata,Entre_Huancane_Villa_Mendoza_3,2129,Butterflies,0
+Heliconia_subulata,Entre_Huancane_Villa_Mendoza_3,2129,Flies,0
+Heliconia_subulata,Entre_Huancane_Villa_Mendoza_3,2129,Honeybees,0
+Heliconia_subulata,Entre_Huancane_Villa_Mendoza_3,2129,Wasps,0
+Heliconia_subulata,Entre_Huancane_Villa_Mendoza_3,2129,Wild bees,0
+Jacaranda_cuspidifolia,Al_lado_carretera_camino_Caranavi,1059,Birds,0
+Jacaranda_cuspidifolia,Al_lado_carretera_camino_Caranavi,1059,Bumblebees,0.8070175438596491
+Jacaranda_cuspidifolia,Al_lado_carretera_camino_Caranavi,1059,Butterflies,0
+Jacaranda_cuspidifolia,Al_lado_carretera_camino_Caranavi,1059,Flies,0
+Jacaranda_cuspidifolia,Al_lado_carretera_camino_Caranavi,1059,Honeybees,0
+Jacaranda_cuspidifolia,Al_lado_carretera_camino_Caranavi,1059,Wasps,0
+Jacaranda_cuspidifolia,Al_lado_carretera_camino_Caranavi,1059,Wild bees,0.19298245614035087
+Ludwigia_elegans,Puente_Sapecho_2,1359,Birds,0
+Ludwigia_elegans,Puente_Sapecho_2,1359,Bumblebees,0
+Ludwigia_elegans,Puente_Sapecho_2,1359,Butterflies,0
+Ludwigia_elegans,Puente_Sapecho_2,1359,Flies,0
+Ludwigia_elegans,Puente_Sapecho_2,1359,Honeybees,0.39285714285714285
+Ludwigia_elegans,Puente_Sapecho_2,1359,Wasps,0.03571428571428571
+Ludwigia_elegans,Puente_Sapecho_2,1359,Wild bees,0.5714285714285714
+Lupinus_altimontanus,Camino_a_Palca_1,4116,Birds,0
+Lupinus_altimontanus,Camino_a_Palca_1,4116,Bumblebees,0
+Lupinus_altimontanus,Camino_a_Palca_1,4116,Butterflies,0
+Lupinus_altimontanus,Camino_a_Palca_1,4116,Flies,0.17582417582417584
+Lupinus_altimontanus,Camino_a_Palca_1,4116,Honeybees,0.6703296703296703
+Lupinus_altimontanus,Camino_a_Palca_1,4116,Wasps,0
+Lupinus_altimontanus,Camino_a_Palca_1,4116,Wild bees,0.15384615384615385
+Lupinus_altimontanus,Hampaturi_alto_1,4305,Birds,0
+Lupinus_altimontanus,Hampaturi_alto_1,4305,Bumblebees,0
+Lupinus_altimontanus,Hampaturi_alto_1,4305,Butterflies,0
+Lupinus_altimontanus,Hampaturi_alto_1,4305,Flies,1
+Lupinus_altimontanus,Hampaturi_alto_1,4305,Honeybees,0
+Lupinus_altimontanus,Hampaturi_alto_1,4305,Wasps,0
+Lupinus_altimontanus,Hampaturi_alto_1,4305,Wild bees,0
+Malva_assurgentiflora,Seguencoma_alto_1,3259,Birds,0
+Malva_assurgentiflora,Seguencoma_alto_1,3259,Bumblebees,0
+Malva_assurgentiflora,Seguencoma_alto_1,3259,Butterflies,0
+Malva_assurgentiflora,Seguencoma_alto_1,3259,Flies,0.1111111111111111
+Malva_assurgentiflora,Seguencoma_alto_1,3259,Honeybees,0.5555555555555556
+Malva_assurgentiflora,Seguencoma_alto_1,3259,Wasps,0
+Malva_assurgentiflora,Seguencoma_alto_1,3259,Wild bees,0.3333333333333333
+Malva_assurgentiflora,Seguencoma_alto_2,3211,Birds,0
+Malva_assurgentiflora,Seguencoma_alto_2,3211,Bumblebees,0
+Malva_assurgentiflora,Seguencoma_alto_2,3211,Butterflies,0
+Malva_assurgentiflora,Seguencoma_alto_2,3211,Flies,0
+Malva_assurgentiflora,Seguencoma_alto_2,3211,Honeybees,0.6
+Malva_assurgentiflora,Seguencoma_alto_2,3211,Wasps,0
+Malva_assurgentiflora,Seguencoma_alto_2,3211,Wild bees,0.4
+Mascagnia_divaricata,Puente_Sapecho_1,415,Birds,0
+Mascagnia_divaricata,Puente_Sapecho_1,415,Bumblebees,0
+Mascagnia_divaricata,Puente_Sapecho_1,415,Butterflies,0
+Mascagnia_divaricata,Puente_Sapecho_1,415,Flies,0
+Mascagnia_divaricata,Puente_Sapecho_1,415,Honeybees,0
+Mascagnia_divaricata,Puente_Sapecho_1,415,Wasps,0
+Mascagnia_divaricata,Puente_Sapecho_1,415,Wild bees,1
+Miconia_stenostachya,Sandillani-Chairo_2,1837,Birds,0
+Miconia_stenostachya,Sandillani-Chairo_2,1837,Bumblebees,0
+Miconia_stenostachya,Sandillani-Chairo_2,1837,Butterflies,0
+Miconia_stenostachya,Sandillani-Chairo_2,1837,Flies,0
+Miconia_stenostachya,Sandillani-Chairo_2,1837,Honeybees,0
+Miconia_stenostachya,Sandillani-Chairo_2,1837,Wasps,0
+Miconia_stenostachya,Sandillani-Chairo_2,1837,Wild bees,1
+Miconia_stenostachya,Sandillani-Chairo_3,1772,Birds,0
+Miconia_stenostachya,Sandillani-Chairo_3,1772,Bumblebees,0
+Miconia_stenostachya,Sandillani-Chairo_3,1772,Butterflies,0.0196078431372549
+Miconia_stenostachya,Sandillani-Chairo_3,1772,Flies,0
+Miconia_stenostachya,Sandillani-Chairo_3,1772,Honeybees,0.9084967320261438
+Miconia_stenostachya,Sandillani-Chairo_3,1772,Wasps,0.013071895424836602
+Miconia_stenostachya,Sandillani-Chairo_3,1772,Wild bees,0.058823529411764705
+Nicotiana_glauca,Lipari,2967,Birds,0.4666666666666667
+Nicotiana_glauca,Lipari,2967,Bumblebees,0
+Nicotiana_glauca,Lipari,2967,Butterflies,0
+Nicotiana_glauca,Lipari,2967,Flies,0
+Nicotiana_glauca,Lipari,2967,Honeybees,0.3333333333333333
+Nicotiana_glauca,Lipari,2967,Wasps,0.2
+Nicotiana_glauca,Lipari,2967,Wild bees,0
+Nicotiana_glauca,Pasando_Villa_Bella_1,3060,Birds,1
+Nicotiana_glauca,Pasando_Villa_Bella_1,3060,Bumblebees,0
+Nicotiana_glauca,Pasando_Villa_Bella_1,3060,Butterflies,0
+Nicotiana_glauca,Pasando_Villa_Bella_1,3060,Flies,0
+Nicotiana_glauca,Pasando_Villa_Bella_1,3060,Honeybees,0
+Nicotiana_glauca,Pasando_Villa_Bella_1,3060,Wasps,0
+Nicotiana_glauca,Pasando_Villa_Bella_1,3060,Wild bees,0
+Palicourea_attenuata,Bosque_Chirca_estacion_biologica_1,2240,Birds,0
+Palicourea_attenuata,Bosque_Chirca_estacion_biologica_1,2240,Bumblebees,0
+Palicourea_attenuata,Bosque_Chirca_estacion_biologica_1,2240,Butterflies,0
+Palicourea_attenuata,Bosque_Chirca_estacion_biologica_1,2240,Flies,0
+Palicourea_attenuata,Bosque_Chirca_estacion_biologica_1,2240,Honeybees,0
+Palicourea_attenuata,Bosque_Chirca_estacion_biologica_1,2240,Wasps,0.8125
+Palicourea_attenuata,Bosque_Chirca_estacion_biologica_1,2240,Wild bees,0.1875
+Petrea_pubescens,Al_lado_Hotel_Villa_Verde_1,931,Birds,0
+Petrea_pubescens,Al_lado_Hotel_Villa_Verde_1,931,Bumblebees,1
+Petrea_pubescens,Al_lado_Hotel_Villa_Verde_1,931,Butterflies,0
+Petrea_pubescens,Al_lado_Hotel_Villa_Verde_1,931,Flies,0
+Petrea_pubescens,Al_lado_Hotel_Villa_Verde_1,931,Honeybees,0
+Petrea_pubescens,Al_lado_Hotel_Villa_Verde_1,931,Wasps,0
+Petrea_pubescens,Al_lado_Hotel_Villa_Verde_1,931,Wild bees,0
+Schwartzia_weddelliana,2_hours_from_Chairo_uphill,1589,Birds,0
+Schwartzia_weddelliana,2_hours_from_Chairo_uphill,1589,Bumblebees,0.07692307692307693
+Schwartzia_weddelliana,2_hours_from_Chairo_uphill,1589,Butterflies,0
+Schwartzia_weddelliana,2_hours_from_Chairo_uphill,1589,Flies,0
+Schwartzia_weddelliana,2_hours_from_Chairo_uphill,1589,Honeybees,0.3076923076923077
+Schwartzia_weddelliana,2_hours_from_Chairo_uphill,1589,Wasps,0.23076923076923078
+Schwartzia_weddelliana,2_hours_from_Chairo_uphill,1589,Wild bees,0.38461538461538464
+Sedum_sp,Jardin_botanico_2,3357,Birds,0
+Sedum_sp,Jardin_botanico_2,3357,Bumblebees,0
+Sedum_sp,Jardin_botanico_2,3357,Butterflies,0
+Sedum_sp,Jardin_botanico_2,3357,Flies,0.043478260869565216
+Sedum_sp,Jardin_botanico_2,3357,Honeybees,0.021739130434782608
+Sedum_sp,Jardin_botanico_2,3357,Wasps,0.2391304347826087
+Sedum_sp,Jardin_botanico_2,3357,Wild bees,0.6956521739130435
+Senecio_clivicola,Hampaturi_medio,4095,Birds,0
+Senecio_clivicola,Hampaturi_medio,4095,Bumblebees,0.030612244897959183
+Senecio_clivicola,Hampaturi_medio,4095,Butterflies,0.030612244897959183
+Senecio_clivicola,Hampaturi_medio,4095,Flies,0.24489795918367346
+Senecio_clivicola,Hampaturi_medio,4095,Honeybees,0.336734693877551
+Senecio_clivicola,Hampaturi_medio,4095,Wasps,0
+Senecio_clivicola,Hampaturi_medio,4095,Wild bees,0.35714285714285715
+Senecio_clivicola,Muela_del_Diablo,3810,Birds,0
+Senecio_clivicola,Muela_del_Diablo,3810,Bumblebees,0
+Senecio_clivicola,Muela_del_Diablo,3810,Butterflies,0.010362694300518135
+Senecio_clivicola,Muela_del_Diablo,3810,Flies,0.6580310880829016
+Senecio_clivicola,Muela_del_Diablo,3810,Honeybees,0.3316062176165803
+Senecio_clivicola,Muela_del_Diablo,3810,Wasps,0
+Senecio_clivicola,Muela_del_Diablo,3810,Wild bees,0
+Siphocampylus_orbignianus,Entre_Pacallo_Huarinillas_1,1111,Birds,0
+Siphocampylus_orbignianus,Entre_Pacallo_Huarinillas_1,1111,Bumblebees,0
+Siphocampylus_orbignianus,Entre_Pacallo_Huarinillas_1,1111,Butterflies,0
+Siphocampylus_orbignianus,Entre_Pacallo_Huarinillas_1,1111,Flies,0
+Siphocampylus_orbignianus,Entre_Pacallo_Huarinillas_1,1111,Honeybees,0
+Siphocampylus_orbignianus,Entre_Pacallo_Huarinillas_1,1111,Wasps,0
+Siphocampylus_orbignianus,Entre_Pacallo_Huarinillas_1,1111,Wild bees,1
+Solanum_albicans,Entre_Huancane_Villa_Mendoza_1,1919,Birds,0
+Solanum_albicans,Entre_Huancane_Villa_Mendoza_1,1919,Bumblebees,0.06569343065693431
+Solanum_albicans,Entre_Huancane_Villa_Mendoza_1,1919,Butterflies,0
+Solanum_albicans,Entre_Huancane_Villa_Mendoza_1,1919,Flies,0
+Solanum_albicans,Entre_Huancane_Villa_Mendoza_1,1919,Honeybees,0
+Solanum_albicans,Entre_Huancane_Villa_Mendoza_1,1919,Wasps,0
+Solanum_albicans,Entre_Huancane_Villa_Mendoza_1,1919,Wild bees,0.9343065693430657
+Solanum_chalmersii,5_min_from_Sandillani_towards_Chairo_2,2000,Birds,0
+Solanum_chalmersii,5_min_from_Sandillani_towards_Chairo_2,2000,Bumblebees,1
+Solanum_chalmersii,5_min_from_Sandillani_towards_Chairo_2,2000,Butterflies,0
+Solanum_chalmersii,5_min_from_Sandillani_towards_Chairo_2,2000,Flies,0
+Solanum_chalmersii,5_min_from_Sandillani_towards_Chairo_2,2000,Honeybees,0
+Solanum_chalmersii,5_min_from_Sandillani_towards_Chairo_2,2000,Wasps,0
+Solanum_chalmersii,5_min_from_Sandillani_towards_Chairo_2,2000,Wild bees,0
+Spermacoce_capitata,Camino_a_Chairo,1242,Birds,0
+Spermacoce_capitata,Camino_a_Chairo,1242,Bumblebees,0
+Spermacoce_capitata,Camino_a_Chairo,1242,Butterflies,1
+Spermacoce_capitata,Camino_a_Chairo,1242,Flies,0
+Spermacoce_capitata,Camino_a_Chairo,1242,Honeybees,0
+Spermacoce_capitata,Camino_a_Chairo,1242,Wasps,0
+Spermacoce_capitata,Camino_a_Chairo,1242,Wild bees,0
+Suessenguthia_multisetosa,Camino_a_Inicua,963,Birds,0.5882352941176471
+Suessenguthia_multisetosa,Camino_a_Inicua,963,Bumblebees,0.11312217194570136
+Suessenguthia_multisetosa,Camino_a_Inicua,963,Butterflies,0.09049773755656108
+Suessenguthia_multisetosa,Camino_a_Inicua,963,Flies,0.00904977375565611
+Suessenguthia_multisetosa,Camino_a_Inicua,963,Honeybees,0.19909502262443438
+Suessenguthia_multisetosa,Camino_a_Inicua,963,Wasps,0
+Suessenguthia_multisetosa,Camino_a_Inicua,963,Wild bees,0
+Symbolanthus_australis,Bosque_Chirca_estacion_biologica_2,2241,Birds,0
+Symbolanthus_australis,Bosque_Chirca_estacion_biologica_2,2241,Bumblebees,0
+Symbolanthus_australis,Bosque_Chirca_estacion_biologica_2,2241,Butterflies,0
+Symbolanthus_australis,Bosque_Chirca_estacion_biologica_2,2241,Flies,0
+Symbolanthus_australis,Bosque_Chirca_estacion_biologica_2,2241,Honeybees,0
+Symbolanthus_australis,Bosque_Chirca_estacion_biologica_2,2241,Wasps,0
+Symbolanthus_australis,Bosque_Chirca_estacion_biologica_2,2241,Wild bees,1
+Tecoma_fulva,Pasando_Villa_Bella_2,3060,Birds,1
+Tecoma_fulva,Pasando_Villa_Bella_2,3060,Bumblebees,0
+Tecoma_fulva,Pasando_Villa_Bella_2,3060,Butterflies,0
+Tecoma_fulva,Pasando_Villa_Bella_2,3060,Flies,0
+Tecoma_fulva,Pasando_Villa_Bella_2,3060,Honeybees,0
+Tecoma_fulva,Pasando_Villa_Bella_2,3060,Wasps,0
+Tecoma_fulva,Pasando_Villa_Bella_2,3060,Wild bees,0
+Tibouchina_bicolor,Camino_de_la_muerte,2494,Birds,0
+Tibouchina_bicolor,Camino_de_la_muerte,2494,Bumblebees,1
+Tibouchina_bicolor,Camino_de_la_muerte,2494,Butterflies,0
+Tibouchina_bicolor,Camino_de_la_muerte,2494,Flies,0
+Tibouchina_bicolor,Camino_de_la_muerte,2494,Honeybees,0
+Tibouchina_bicolor,Camino_de_la_muerte,2494,Wasps,0
+Tibouchina_bicolor,Camino_de_la_muerte,2494,Wild bees,0
+Vachellia_aroma,Mecapaca_1,2898,Birds,0
+Vachellia_aroma,Mecapaca_1,2898,Bumblebees,0
+Vachellia_aroma,Mecapaca_1,2898,Butterflies,0
+Vachellia_aroma,Mecapaca_1,2898,Flies,0.4
+Vachellia_aroma,Mecapaca_1,2898,Honeybees,0
+Vachellia_aroma,Mecapaca_1,2898,Wasps,0.6
+Vachellia_aroma,Mecapaca_1,2898,Wild bees,0
+Vachellia_aroma,Mecapaca_2,3012,Birds,0
+Vachellia_aroma,Mecapaca_2,3012,Bumblebees,0
+Vachellia_aroma,Mecapaca_2,3012,Butterflies,0
+Vachellia_aroma,Mecapaca_2,3012,Flies,0
+Vachellia_aroma,Mecapaca_2,3012,Honeybees,1
+Vachellia_aroma,Mecapaca_2,3012,Wasps,0
+Vachellia_aroma,Mecapaca_2,3012,Wild bees,0
+Warszewiczia_coccinea,Camino_a_Caranavi,775,Birds,0
+Warszewiczia_coccinea,Camino_a_Caranavi,775,Bumblebees,0
+Warszewiczia_coccinea,Camino_a_Caranavi,775,Butterflies,0
+Warszewiczia_coccinea,Camino_a_Caranavi,775,Flies,0
+Warszewiczia_coccinea,Camino_a_Caranavi,775,Honeybees,0.712
+Warszewiczia_coccinea,Camino_a_Caranavi,775,Wasps,0
+Warszewiczia_coccinea,Camino_a_Caranavi,775,Wild bees,0.288

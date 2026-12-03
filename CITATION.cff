@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the paper and this archive."
+type: dataset
+title: "Data and code for: Pollinator-fit traits are decoupled from flower size across an Andean altitudinal gradient"
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: Romero-Bravo
+    given-names: Andrés
+    orcid: "https://orcid.org/0000-0003-0810-363X"
+    affiliation: "Department of Biology, Biodiversity Unit, Lund University, Sweden"
+    email: andres.romero_bravo@biol.lu.se
+  - family-names: Opedal
+    given-names: Øystein H.
+    orcid: "https://orcid.org/0000-0002-7841-6933"
+    affiliation: "Department of Biology, Biodiversity Unit, Lund University, Sweden"
+  - family-names: Lozada-Gobilard
+    given-names: Sissi
+    orcid: "https://orcid.org/0000-0002-1177-4015"
+    affiliation: "Department of Biology, Biodiversity Unit, Lund University, Sweden; Instituto de Ecología, Universidad Mayor de San Andrés, La Paz, Bolivia"
+keywords:
+  - allometry
+  - floral integration
+  - canalisation
+  - pollination
+  - altitudinal gradient
+  - tropical Andes
+  - Bolivia

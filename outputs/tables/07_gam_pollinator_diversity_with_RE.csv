@@ -1,0 +1,7 @@
+term,edf,Ref.df,F,p-value,model
+s(n_pollinator_groups):slope_type3advertisement_on_advertisement,2.1436550214286993e-5,3,4.435238996614341e-6,0.43575684551125415,"slope ~ s(n_groups, by = trait type) + RE"
+s(n_pollinator_groups):slope_type3corolla_fit_on_advertisement,1.0277288677068075,3,8.717873148263674,0.0057280336804332865,"slope ~ s(n_groups, by = trait type) + RE"
+s(n_pollinator_groups):slope_type3reproductive_fit_on_advertisement,1.858697980518184e-4,3,5.069862638669302e-5,0.361581435347064,"slope ~ s(n_groups, by = trait type) + RE"
+s(n_pollinator_groups):trait_typeadvertisement,0.00021034273442342726,3,1.2684036090943569e-5,0.6982019060031949,"CV ~ s(n_groups, by = trait type) + RE"
+s(n_pollinator_groups):trait_typecorolla_fit,0.7284961338610794,3,1.2562529693752704,0.07911570082933972,"CV ~ s(n_groups, by = trait type) + RE"
+s(n_pollinator_groups):trait_typereproductive_fit,0.7698910312050464,3,1.717516856436034,0.059652296046695974,"CV ~ s(n_groups, by = trait type) + RE"

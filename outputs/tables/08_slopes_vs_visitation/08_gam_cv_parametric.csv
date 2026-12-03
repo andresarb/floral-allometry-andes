@@ -1,0 +1,43 @@
+pollinator_group,term,Estimate,Std.Error,t_value,p_value
+Birds,(Intercept),-2.264,0.126,-17.991,<0.001
+Birds,corolla width,0.064,0.135,0.477,0.635
+Birds,opening diameter,0.411,0.146,2.814,0.007
+Birds,corolla length,-0.49,0.129,-3.802,<0.001
+Birds,dist. to anther,-0.144,0.129,-1.12,0.268
+Birds,dist. to stigma,-0.268,0.129,-2.083,0.042
+Bumblebees,(Intercept),-2.427,0.109,-22.29,<0.001
+Bumblebees,corolla width,0.152,0.118,1.289,0.207
+Bumblebees,opening diameter,0.327,0.157,2.089,0.045
+Bumblebees,corolla length,0.049,0.123,0.399,0.693
+Bumblebees,dist. to anther,-0.008,0.123,-0.062,0.951
+Bumblebees,dist. to stigma,-0.169,0.123,-1.38,0.178
+Butterflies,(Intercept),-2.262,0.157,-14.41,<0.001
+Butterflies,corolla width,0.071,0.06,1.189,0.247
+Butterflies,opening diameter,0.238,0.085,2.79,0.011
+Butterflies,corolla length,0.113,0.066,1.708,0.102
+Butterflies,dist. to anther,0.21,0.066,3.164,0.005
+Butterflies,dist. to stigma,0.076,0.066,1.148,0.263
+Flies,(Intercept),-2.306,0.095,-24.173,<0.001
+Flies,corolla width,0.215,0.089,2.429,0.019
+Flies,opening diameter,0.48,0.134,3.582,<0.001
+Flies,corolla length,-0.014,0.103,-0.133,0.895
+Flies,dist. to anther,0.244,0.098,2.495,0.016
+Flies,dist. to stigma,0.164,0.1,1.638,0.108
+Honeybees,(Intercept),-2.191,0.089,-24.747,<0.001
+Honeybees,corolla width,0.078,0.1,0.781,0.437
+Honeybees,opening diameter,0.375,0.14,2.679,0.009
+Honeybees,corolla length,-0.172,0.107,-1.606,0.113
+Honeybees,dist. to anther,0.027,0.105,0.253,0.801
+Honeybees,dist. to stigma,-0.072,0.107,-0.67,0.505
+Wasps,(Intercept),-2.265,0.129,-17.566,<0.001
+Wasps,corolla width,0.069,0.12,0.575,0.571
+Wasps,opening diameter,0.287,0.201,1.43,0.166
+Wasps,corolla length,-0.146,0.15,-0.972,0.342
+Wasps,dist. to anther,0.156,0.133,1.173,0.253
+Wasps,dist. to stigma,-0.333,0.362,-0.92,0.368
+Wild bees,(Intercept),-2.296,0.079,-29.111,<0.001
+Wild bees,corolla width,0.117,0.091,1.283,0.202
+Wild bees,opening diameter,0.462,0.123,3.765,<0.001
+Wild bees,corolla length,-0.041,0.093,-0.445,0.657
+Wild bees,dist. to anther,0.139,0.09,1.546,0.125
+Wild bees,dist. to stigma,0.055,0.091,0.61,0.543

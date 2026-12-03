@@ -1,0 +1,2 @@
+n_combinations,emm_adv_min,emm_adv_max,emm_corolla_fit_min,emm_corolla_fit_max,emm_reproductive_fit_min,emm_reproductive_fit_max,max_p_type,prop_adv_gt_cfit_sig,prop_adv_gt_rfit_sig,prop_cfit_rfit_ns
+256,0.52966909955554,0.5819201720283743,0.26883882572090806,0.32701996222858615,0.25462415763702495,0.30719242183253703,1.0765909217748342e-8,1,1,1

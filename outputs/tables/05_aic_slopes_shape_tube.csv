@@ -1,0 +1,6 @@
+model,term,df,AIC,dAIC
+Ecoregion model (slopes),No floral shape (baseline),10,167.85375307120472,0
+Ecoregion model (slopes),Floral shape (fixed effect),13,173.7589113202461,5.905158249041392
+Ecoregion model (slopes),Floral shape (random intercept),11,169.853753072953,2.000000001748276
+Ecoregion model (slopes),Tubular vs non-tubular (fixed effect),11,169.85277753031096,1.9990244591062378
+Ecoregion model (slopes),Tubular vs non-tubular (random intercept),11,169.85375307116442,1.999999999959698
