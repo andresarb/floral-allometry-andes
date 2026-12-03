@@ -5,7 +5,7 @@ Andrés Romero-Bravo, Øystein H. Opedal, Sissi Lozada-Gobilard
 This repository contains the field data and the R code used for all analyses,
 figures and tables in the paper (Functional Ecology, submitted).
 
-**Archived version:** Zenodo, https://doi.org/10.5281/zenodo.XXXXXXX
+**Archived version:** Zenodo, https://doi.org/10.5281/zenodo.24779478
 **Contact:** Andrés Romero-Bravo (andres.romero_bravo@biol.lu.se)
 
 ## Study
